@@ -1,0 +1,1 @@
+{"gross": "4/5", "mode": "synthetic experimental", "net": "0", "run": "494ff99cd9dfeff411cf4a5f1799a9eeed01083bef76e574866cb6415c263245", "scheduled": "2020-06-08T13:30:00Z", "scope": "isolated #159 fixture", "weights": {"Fixture 1": "-1/5", "Fixture 2": "-1/5", "Fixture 6": "1/5", "Fixture 7": "1/5"}}
